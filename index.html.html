@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff8fc5">
+  <title>Sweetland 🍦 | Um mundo de sabores e diversão!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--pink:#ff8fc5;--pink-dark:#ed69aa;--mint:#a8ead4;--mint-dark:#4bb99a;--cream:#fffaf5;--ink:#493b49;--muted:#786b78;--white:#fff;--shadow:0 12px 35px #b85d8b1c}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Poppins',sans-serif}
+    a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.container{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#fffaf5ed;backdrop-filter:blur(12px);border-bottom:1px solid #f6e6ef}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-size:1.55rem;font-weight:800;color:var(--pink-dark)}.brand-mark{width:45px;height:45px;border-radius:16px;background:var(--mint);display:grid;place-items:center;font-size:1.7rem}
+    nav{display:flex;align-items:center;gap:26px;font-size:.9rem;font-weight:600}nav a:hover{color:var(--pink-dark)}.cart-button,.primary{border:0;border-radius:999px;background:var(--pink-dark);color:white;padding:12px 20px;font-weight:700;box-shadow:0 7px 18px #ed69aa35}.cart-button span{background:white;color:var(--pink-dark);padding:2px 8px;border-radius:20px;margin-left:5px}
+    .hero{padding:76px 0 68px;background:radial-gradient(circle at 85% 20%,#fff 0 9%,transparent 9.5%),linear-gradient(120deg,#ffe0ef,#fff1f7 52%,#d9f8ed);overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px}.eyebrow{display:inline-block;background:#fff;border:1px solid #f7c7df;color:var(--pink-dark);padding:7px 14px;border-radius:30px;font-size:.8rem;font-weight:700}.hero h1{font-size:clamp(2.6rem,6vw,4.7rem);line-height:1.08;margin:18px 0;color:#543d51;font-weight:800;letter-spacing:-2px}.hero h1 em{font-style:normal;color:var(--pink-dark)}.hero p{max-width:520px;color:var(--muted);line-height:1.8}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.secondary{border:2px solid var(--mint-dark);color:#328d75;background:#ffffffa8;border-radius:999px;padding:10px 19px;font-weight:700}
+    .hero-art{min-height:330px;display:grid;place-items:center;position:relative}.ice-cream{font-size:clamp(9rem,22vw,15rem);filter:drop-shadow(0 20px 12px #b95c8c28);transform:rotate(-9deg);animation:float 4s ease-in-out infinite}.bubble{position:absolute;border-radius:50%;display:grid;place-items:center;background:white;box-shadow:var(--shadow);font-size:2rem}.b1{top:15%;left:8%;width:70px;height:70px}.b2{right:5%;top:20%;width:85px;height:85px}.b3{bottom:8%;left:20%;width:60px;height:60px}@keyframes float{50%{transform:translateY(-14px) rotate(5deg)}}
+    section{padding:68px 0}.section-head{text-align:center;margin-bottom:30px}.section-head .mini{color:var(--mint-dark);font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:1.5px}.section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:8px 0}.section-head p{color:var(--muted);margin:0}
+    .categories{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 28px}.filter{border:1px solid #f1d9e5;background:white;color:var(--ink);border-radius:30px;padding:9px 16px;font-weight:600}.filter.active,.filter:hover{background:var(--mint);border-color:var(--mint);color:#286e5d}
+    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:white;border:1px solid #f5e7ee;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);transition:.2s}.product:hover{transform:translateY(-5px)}.product-visual{height:160px;display:grid;place-items:center;font-size:5rem;background:linear-gradient(135deg,#ffe2ef,#e1fbf1)}.product:nth-child(3n+2) .product-visual{background:linear-gradient(135deg,#e1fbf1,#fff0d9)}.product:nth-child(3n) .product-visual{background:linear-gradient(135deg,#fff0d9,#f9e3ff)}.product-info{padding:18px}.product-info h3{margin:0 0 5px;font-size:1.05rem}.product-info p{margin:0;color:var(--muted);font-size:.82rem;min-height:42px}.product-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:15px}.price{font-weight:800;color:var(--pink-dark);font-size:1.1rem}.add{border:0;background:var(--mint);color:#286e5d;border-radius:50%;width:39px;height:39px;font-size:1.35rem;font-weight:700}.add:hover{background:#83dfc3}
+    .promo{background:linear-gradient(110deg,#f88fc1,#f7a9d0 55%,#a8ead4);padding:35px;border-radius:28px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#fff;box-shadow:var(--shadow)}.promo h2{font-size:clamp(1.6rem,4vw,2.5rem);margin:0 0 7px}.promo p{margin:0}.promo .tag{font-size:3.5rem}.promo small{display:block;margin-top:8px;opacity:.9}
+    .delivery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.benefit{background:#fff;border-radius:20px;padding:24px;text-align:center;border:1px solid #f5e7ee}.benefit .emoji{font-size:2.4rem}.benefit h3{margin:10px 0 5px}.benefit p{margin:0;color:var(--muted);font-size:.88rem;line-height:1.6}
+    footer{background:#463947;color:#fff;padding:35px 0}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.footer-brand{font-size:1.4rem;font-weight:800}.footer-brand span{color:#ff9dca}footer p{color:#e9dce6;font-size:.85rem;margin:6px 0}
+    .cart-panel{position:fixed;inset:0;background:#2c1b2c70;z-index:30;display:none;justify-content:flex-end}.cart-panel.open{display:flex}.cart{width:min(430px,100%);height:100%;background:var(--cream);padding:24px;overflow:auto;box-shadow:-10px 0 30px #0002}.cart-head{display:flex;justify-content:space-between;align-items:center}.close{border:0;background:#f8dfeb;border-radius:50%;width:38px;height:38px;font-size:1.2rem}.cart-items{margin:20px 0}.cart-line{display:flex;justify-content:space-between;gap:10px;padding:13px 0;border-bottom:1px solid #eedee7}.cart-line small{display:block;color:var(--muted)}.remove{border:0;background:none;color:#c65b8c;font-weight:700}.total{display:flex;justify-content:space-between;font-size:1.15rem;font-weight:800;padding:15px 0}.checkout{width:100%;border:0;border-radius:14px;background:var(--mint-dark);color:white;padding:14px;font-weight:700}.empty{text-align:center;color:var(--muted);padding:35px 0}.notice{font-size:.78rem;color:var(--muted);line-height:1.5;margin-top:12px}
+    @media(max-width:760px){nav{display:none}.hero{padding:48px 0}.hero-grid{grid-template-columns:1fr;text-align:center}.hero p{margin:auto}.hero-actions{justify-content:center}.hero-art{min-height:230px}.ice-cream{font-size:10rem}.products{grid-template-columns:repeat(2,1fr)}.delivery-grid{grid-template-columns:1fr}.promo{padding:25px}.promo .tag{font-size:2.5rem}}
+    @media(max-width:470px){.products{grid-template-columns:1fr}.product-visual{height:135px}.brand{font-size:1.25rem}.cart-button{padding:10px 14px}.hero h1{letter-spacing:-1px}}
+  </style>
+</head>
+<body>
+<header><div class="container nav">
+  <a class="brand" href="#"><span class="brand-mark">🍦</span> sweetland</a>
+  <nav><a href="#inicio">Início</a><a href="#cardapio">Cardápio</a><a href="#promocoes">Promoções</a><a href="#delivery">Delivery</a></nav>
+  <button class="cart-button" onclick="toggleCart()">🛍️ Sacola <span id="cart-count">0</span></button>
+</div></header>
+<main>
+  <section class="hero" id="inicio"><div class="container hero-grid">
+    <div><span class="eyebrow">🍓 Seu momento mais doce começa aqui</span><h1>Um mundo de <em>sabores</em> e diversão!</h1><p>Na Sweetland, cada colherada é uma alegria! Descubra sorvetes, milk-shakes, açaí e sobremesas cheias de coberturas e confeitos.</p><div class="hero-actions"><a class="primary" href="#cardapio">Ver cardápio 🍨</a><a class="secondary" href="#delivery">Peça delivery</a></div></div>
+    <div class="hero-art"><div class="bubble b1">🍒</div><div class="bubble b2">✨</div><div class="bubble b3">🍓</div><div class="ice-cream">🍦</div></div>
+  </div></section>
+  <section id="cardapio"><div class="container">
+    <div class="section-head"><span class="mini">Feito para adoçar seu dia</span><h2>Nosso cardápio 🍧</h2><p>Escolha seu favorito e monte seu momento Sweetland.</p></div>
+    <div class="categories" id="filters"><button class="filter active" data-cat="Todos">Tudo</button><button class="filter" data-cat="Sorvetes">Sorvetes</button><button class="filter" data-cat="Milk-shakes">Milk-shakes</button><button class="filter" data-cat="Açaí">Açaí</button><button class="filter" data-cat="Casquinhas">Casquinhas</button><button class="filter" data-cat="Taças">Taças</button></div>
+    <div class="products" id="products"></div>
+  </div></section>
+  <section id="promocoes" style="padding-top:0"><div class="container"><div class="promo"><div><h2>Promoção para deixar tudo mais doce! 💗</h2><p>Na compra de 2 milk-shakes, ganhe 10% de desconto no pedido.</p><small>*Desconto aplicado ao adicionar dois milk-shakes. Consulte condições e disponibilidade.</small></div><div class="tag">🎉🍨</div></div></div></section>
+  <section id="delivery"><div class="container"><div class="section-head"><span class="mini">A felicidade vai até você</span><h2>Sweetland na sua casa 🛵</h2><p>Peça suas delícias sem sair do conforto de casa.</p></div>
+    <div class="delivery-grid"><article class="benefit"><div class="emoji">🛵</div><h3>Delivery fácil</h3><p>Monte seu pedido pela sacola e confira os itens antes de finalizar.</p></article><article class="benefit"><div class="emoji">🎁</div><h3>Descontos especiais</h3><p>Aproveite nossas ofertas e fique de olho nas próximas novidades.</p></article><article class="benefit"><div class="emoji">🍓</div><h3>Do seu jeitinho</h3><p>Escolha sabores, coberturas e confeitos para criar sua combinação.</p></article></div>
+  </div></section>
+</main>
+<footer><div class="container footer-row"><div><div class="footer-brand">🍦 <span>sweetland</span></div><p>Um mundo de sabores e diversão!</p></div><div><p>Rosa chiclete 💗 • Verde menta 🌿</p><p>© 2026 Sweetland. Todos os direitos reservados.</p></div></div></footer>
+<div class="cart-panel" id="cart-panel" onclick="if(event.target===this)toggleCart()"><aside class="cart"><div class="cart-head"><h2>Minha sacola 🛍️</h2><button class="close" onclick="toggleCart()">✕</button></div><div id="cart-items" class="cart-items"></div><div class="total"><span>Total</span><span id="total">R$ 0,00</span></div><button class="checkout" onclick="finishOrder()">Copiar resumo do pedido</button><p class="notice">O resumo será copiado para você enviar à Sweetland pelo canal de atendimento. Configure um número ou link de WhatsApp para receber pedidos diretamente.</p></aside></div>
+<script>
+const products=[
+ {name:"Sorvete 1 bola",cat:"Sorvetes",desc:"Escolha entre sabores cremosos do dia.",price:6,emoji:"🍨"},
+ {name:"Sorvete 2 bolas",cat:"Sorvetes",desc:"Dois sabores para combinar como quiser.",price:10,emoji:"🍦"},
+ {name:"Milk-shake de morango",cat:"Milk-shakes",desc:"Cremoso, geladinho e cheio de sabor.",price:16,emoji:"🍓"},
+ {name:"Milk-shake de chocolate",cat:"Milk-shakes",desc:"Chocolate batido com muito carinho.",price:16,emoji:"🍫"},
+ {name:"Açaí tradicional",cat:"Açaí",desc:"Açaí com banana e granola.",price:15,emoji:"🫐"},
+ {name:"Açaí completo",cat:"Açaí",desc:"Açaí com frutas, leite em pó e confeitos.",price:21,emoji:"🍌"},
+ {name:"Casquinha",cat:"Casquinhas",desc:"Casquinha crocante com seu sabor favorito.",price:5,emoji:"🍦"},
+ {name:"Casquinha trufada",cat:"Casquinhas",desc:"Casquinha com cobertura especial.",price:8,emoji:"🍫"},
+ {name:"Taça Sweetland",cat:"Taças",desc:"Sorvete, calda, chantilly e confeitos.",price:22,emoji:"🍧"},
+ {name:"Taça frutas",cat:"Taças",desc:"Sorvete com frutas fresquinhas e calda.",price:24,emoji:"🍒"}
+];
+let cart=[];let active="Todos";
+const money=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+function renderProducts(){const list=products.filter(p=>active==="Todos"||p.cat===active);document.getElementById("products").innerHTML=list.map(p=>`<article class="product"><div class="product-visual">${p.emoji}</div><div class="product-info"><h3>${p.name}</h3><p>${p.desc}</p><div class="product-bottom"><span class="price">${money(p.price)}</span><button class="add" aria-label="Adicionar ${p.name}" onclick="addToCart('${p.name}')">+</button></div></div></article>`).join("");}
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("button[data-cat]");if(!b)return;active=b.dataset.cat;document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x===b));renderProducts()});
+function addToCart(name){const p=products.find(x=>x.name===name);const item=cart.find(x=>x.name===name);if(item)item.qty++;else cart.push({...p,qty:1});renderCart();}
+function totalValue(){return cart.reduce((s,p)=>s+p.price*p.qty,0)}
+function discount(){return cart.filter(p=>p.cat==="Milk-shakes").reduce((s,p)=>s+p.qty,0)>=2?cart.filter(p=>p.cat==="Milk-shakes").reduce((s,p)=>s+p.price*p.qty,0)*.1:0}
+function renderCart(){document.getElementById("cart-count").textContent=cart.reduce((s,p)=>s+p.qty,0);const el=document.getElementById("cart-items");if(!cart.length){el.innerHTML='<div class="empty">Sua sacola está vazia 🍦<br>Escolha uma delícia no cardápio!</div>'}else{el.innerHTML=cart.map(p=>`<div class="cart-line"><div><strong>${p.name}</strong><small>${p.qty} × ${money(p.price)}</small></div><div><strong>${money(p.qty*p.price)}</strong><br><button class="remove" onclick="removeItem('${p.name}')">Remover</button></div></div>`).join("")}document.getElementById("total").textContent=money(totalValue()-discount());}
+function removeItem(name){cart=cart.filter(p=>p.name!==name);renderCart()}
+function toggleCart(){document.getElementById("cart-panel").classList.toggle("open")}
+async function finishOrder(){if(!cart.length){alert("Adicione pelo menos um produto à sacola.");return}let lines=cart.map(p=>`${p.qty}x ${p.name} — ${money(p.qty*p.price)}`).join("\n");let d=discount();let summary=`Pedido Sweetland 🍦\n${lines}\n${d?`Desconto milk-shake: -${money(d)}\n`:""}Total: ${money(totalValue()-d)}\n\nGostaria de confirmar disponibilidade e taxa de entrega.`;try{await navigator.clipboard.writeText(summary);alert("Resumo copiado! Agora é só colar no atendimento da Sweetland.");}catch(e){alert(summary)}}
+renderProducts();renderCart();
+</script>
+</body></html>
